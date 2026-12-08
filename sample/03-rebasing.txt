@@ -1,0 +1,30 @@
+Exercise 3: Rebase a local feature
+
+Prerequisite: Complete exercise 2 and start on learning/base.
+
+Requirements:
+1. Run git switch -c learning/glossary.
+2. Create sample/glossary.txt defining branch and rebase, then stage
+   and commit only that file. Record the commit ID using git rev-parse HEAD.
+3. Switch to learning/base, add a sentence about reviewing changes to
+   sample/notes.txt, and commit only that change.
+4. Switch to learning/glossary and run git rebase learning/base.
+   The changes affect separate files, so no conflict is expected.
+5. Inspect the history, then switch to learning/base and integrate the
+   rebased feature using git merge --ff-only learning/glossary.
+
+Completion checks:
+- After rebasing, the glossary commit has a new ID and its parent is
+   learning/base (compare git rev-parse HEAD~1 with git rev-parse learning/base
+   before performing the final merge).
+- After merging, both branches point to the same commit, and both the
+   notes update and glossary are present.
+- git log --graph --oneline --all shows the rebased feature as a linear
+   continuation of the updated base; the earlier exercise's merge remains.
+- git status reports a clean working tree.
+
+Recovery and safety:
+- If a conflict occurs, inspect git status, resolve the marked content,
+   stage the resolved files, and run git rebase --continue.
+- To abandon an in-progress rebase, run git rebase --abort.
+- Never rebase commits that others already use. No push is required here.

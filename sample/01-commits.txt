@@ -1,0 +1,14 @@
+Exercise 1: Focused commits
+
+Requirements:
+1. On learning/base, create sample/notes.txt with a sentence explaining
+   what a Git commit represents.
+2. Review git diff, stage only sample/notes.txt with git add, and review
+   git diff --staged before committing with a descriptive message.
+3. Add a second sentence explaining the staging area and commit that
+   change separately using the same review process.
+
+Completion checks:
+- git log -2 --oneline shows two descriptive commits.
+- git show HEAD and git show HEAD~1 each show one focused change.
+- git status reports a clean working tree.

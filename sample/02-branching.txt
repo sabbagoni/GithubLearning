@@ -1,0 +1,17 @@
+Exercise 2: Feature branch and merge
+
+Prerequisite: Complete exercise 1 and start on learning/base.
+
+Requirements:
+1. Run git switch -c learning/checklist.
+2. Create sample/checklist.txt listing: review changes, stage files,
+   commit, and inspect history. Stage and commit only that file.
+3. Switch to learning/base and confirm sample/checklist.txt is absent.
+4. Merge the feature using git merge --no-ff learning/checklist and
+   provide a descriptive merge message.
+
+Completion checks:
+- sample/checklist.txt is now present on learning/base.
+- git log --graph --oneline --all shows the feature and merge commit.
+- git rev-list --parents -n 1 HEAD lists the merge commit and two parents.
+- git status reports a clean working tree.
