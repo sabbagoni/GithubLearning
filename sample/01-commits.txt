@@ -13,4 +13,5 @@ Completion checks:
 - git show HEAD and git show HEAD~1 each show one focused change.
 - git status reports a clean working tree.
 - Adding a new line. 
+- Adding 2nd line. 
 
