@@ -12,6 +12,6 @@ Completion checks:
 - git log -2 --oneline shows two descriptive commits.
 - git show HEAD and git show HEAD~1 each show one focused change.
 - git status reports a clean working tree.
-- Adding a new line. 
+- Adding a new line -- Testing the conflict.
 - Adding 2nd line. 
 
