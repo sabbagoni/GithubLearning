@@ -14,5 +14,4 @@ Completion checks:
 - git status reports a clean working tree.
 - Adding a new line -- changed on MAIN for conflict practice.
 - Adding 2nd line -- also changed on MAIN.
-- MAIN version of Line 3 (intentionally conflicts with branch-1).
-
+- Adding Line 3.
